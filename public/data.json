@@ -1,0 +1,234 @@
+{
+  "vocabulary": [
+    {
+      "id": 1,
+      "word": "Serendipity",
+      "pronunciation": "/ˌser.ən.dɪp.ə.ti/",
+      "definition": "The occurrence of events by chance in a happy or beneficial way",
+      "example": "Meeting my best friend was pure serendipity.",
+      "difficulty": "Advanced",
+      "category": "General"
+    },
+    {
+      "id": 2,
+      "word": "Eloquent",
+      "pronunciation": "/ˈel.ə.kwənt/",
+      "definition": "Fluent or persuasive in speaking or writing",
+      "example": "The speaker gave an eloquent speech that moved the audience.",
+      "difficulty": "Intermediate",
+      "category": "General"
+    },
+    {
+      "id": 3,
+      "word": "Ephemeral",
+      "pronunciation": "/ɪˈfem.ər.əl/",
+      "definition": "Lasting for a very short time",
+      "example": "The beauty of cherry blossoms is ephemeral.",
+      "difficulty": "Advanced",
+      "category": "General"
+    },
+    {
+      "id": 4,
+      "word": "Ambiguous",
+      "pronunciation": "/æmˈbɪɡ.ju.əs/",
+      "definition": "Open to more than one interpretation; unclear",
+      "example": "The instructions were ambiguous and confused many people.",
+      "difficulty": "Intermediate",
+      "category": "General"
+    },
+    {
+      "id": 5,
+      "word": "Pragmatic",
+      "pronunciation": "/præɡˈmæt.ɪk/",
+      "definition": "Dealing with things in a realistic and practical way based on actual circumstances",
+      "example": "We need a pragmatic approach to solve this problem.",
+      "difficulty": "Advanced",
+      "category": "General"
+    },
+    {
+      "id": 6,
+      "word": "Meticulous",
+      "pronunciation": "/məˈtɪk.jə.ləs/",
+      "definition": "Showing great attention to detail; very careful and precise",
+      "example": "She did a meticulous job on the project.",
+      "difficulty": "Intermediate",
+      "category": "General"
+    }
+  ],
+  "expressions": [
+    {
+      "id": 1,
+      "expression": "Break a leg",
+      "pronunciation": "/ˌbreɪk ə ˈleɡ/",
+      "meaning": "A way of wishing someone good luck, especially before a performance",
+      "example": "Good luck on your presentation tomorrow. Break a leg!",
+      "difficulty": "Beginner"
+    },
+    {
+      "id": 2,
+      "expression": "Piece of cake",
+      "pronunciation": "/ˌpiːs əv ˈkeɪk/",
+      "meaning": "Something that is very easy to do",
+      "example": "The exam was a piece of cake for her.",
+      "difficulty": "Beginner"
+    },
+    {
+      "id": 3,
+      "expression": "Hit the books",
+      "pronunciation": "/ˌhɪt ðə ˈbʊks/",
+      "meaning": "To study hard",
+      "example": "I need to hit the books before the finals.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": 4,
+      "expression": "Once in a blue moon",
+      "pronunciation": "/ˌwʌns ɪn ə ˌbluː ˈmuːn/",
+      "meaning": "Very rarely; almost never",
+      "example": "I see him once in a blue moon.",
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": 5,
+      "expression": "Raining cats and dogs",
+      "pronunciation": "/ˌreɪn.ɪŋ ˌkæts ənd ˈdɔɡz/",
+      "meaning": "Raining very heavily",
+      "example": "It's raining cats and dogs outside!",
+      "difficulty": "Beginner"
+    }
+  ],
+  "grammar": [
+    {
+      "id": 1,
+      "topic": "Present Perfect Tense",
+      "description": "Used to describe actions that started in the past and continue into the present, or just happened",
+      "rule": "Subject + have/has + past participle",
+      "examples": [
+        "I have lived here for 5 years.",
+        "She has finished her homework.",
+        "We have been friends since childhood."
+      ],
+      "difficulty": "Intermediate",
+      "commonMistakes": "Not using correct past participles or confusing with simple past"
+    },
+    {
+      "id": 2,
+      "topic": "Conditional Sentences",
+      "description": "Sentences expressing a condition and the result of that condition",
+      "rule": "If + condition, + result. Can be First, Second, or Third Conditional",
+      "examples": [
+        "If it rains, I will stay home. (First Conditional)",
+        "If I were you, I would apologize. (Second Conditional)",
+        "If I had known, I would have helped. (Third Conditional)"
+      ],
+      "difficulty": "Advanced",
+      "commonMistakes": "Mixing tenses or using wrong conditional form"
+    },
+    {
+      "id": 3,
+      "topic": "Relative Clauses",
+      "description": "Clauses that provide additional information about a noun",
+      "rule": "Use who, whom, which, that, where, when, why",
+      "examples": [
+        "The book that I read was interesting.",
+        "The person who helped me is my friend.",
+        "The house where I grew up is beautiful."
+      ],
+      "difficulty": "Intermediate",
+      "commonMistakes": "Choosing wrong relative pronoun or creating sentence fragments"
+    },
+    {
+      "id": 4,
+      "topic": "Passive Voice",
+      "description": "When the subject receives the action instead of performing it",
+      "rule": "Subject + be + past participle (+ by + agent)",
+      "examples": [
+        "The cake was eaten by the children.",
+        "This book was written in 1950.",
+        "English is spoken in many countries."
+      ],
+      "difficulty": "Intermediate",
+      "commonMistakes": "Incorrect auxiliary verbs or wrong past participles"
+    }
+  ],
+  "reading": [
+    {
+      "id": 1,
+      "title": "The Power of Persistence",
+      "content": "Success is not always about talent or luck. Often, it is about persistence and the willingness to keep trying despite failures. Many famous entrepreneurs and athletes have experienced numerous setbacks before achieving their goals. Thomas Edison failed over 1,000 times before inventing the light bulb. J.K. Rowling faced rejection from multiple publishers before Harry Potter became a global phenomenon. These stories remind us that failure is not the end, but rather a stepping stone to success. The key is to learn from mistakes, adapt your strategy, and continue moving forward with determination.",
+      "difficulty": "Beginner",
+      "vocabulary": ["persistence", "setbacks", "phenomenon", "entrepreneur"],
+      "questions": [
+        "What is the main idea of the passage?",
+        "Give two examples of famous people who faced failures.",
+        "What does the author suggest about learning from mistakes?"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Climate Change and Our Future",
+      "content": "Climate change is one of the most pressing challenges of our time. Rising global temperatures, melting glaciers, and extreme weather events are becoming more frequent. Scientists agree that human activities, particularly the burning of fossil fuels, are the primary cause. To address this crisis, we must transition to renewable energy sources, reduce carbon emissions, and promote sustainable practices. Individual actions matter too. By making conscious choices about consumption, transportation, and energy use, we can contribute to a healthier planet. The time to act is now, as delaying action will only make the problem more severe.",
+      "difficulty": "Intermediate",
+      "vocabulary": ["climate", "glacier", "emissions", "sustainable", "renewable"],
+      "questions": [
+        "What are the main causes of climate change?",
+        "Name three ways individuals can help combat climate change.",
+        "Why is it important to act on climate change now?"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Art of Mindfulness",
+      "content": "Mindfulness is the practice of paying full attention to the present moment without judgment. It originates from Buddhist meditation traditions but has become increasingly popular in modern Western society. Research shows that regular mindfulness practice can reduce stress, anxiety, and depression. It improves focus, emotional regulation, and overall well-being. Simple mindfulness techniques include meditation, deep breathing exercises, and mindful eating. You can practice mindfulness anywhere, anytime – whether you're walking, eating, or simply observing your surroundings. In our fast-paced world filled with distractions, cultivating mindfulness can be a powerful tool for achieving inner peace and clarity.",
+      "difficulty": "Advanced",
+      "vocabulary": ["mindfulness", "meditation", "emotional regulation", "cultivating"],
+      "questions": [
+        "What is the origin of mindfulness?",
+        "List three benefits of regular mindfulness practice.",
+        "Provide examples of simple mindfulness techniques."
+      ]
+    }
+  ],
+  "pronunciation": [
+    {
+      "id": 1,
+      "word": "Thorough",
+      "correctPronunciation": "/ˈθɝ.oʊ/",
+      "commonMistake": "/θɔ.rʌf/",
+      "tips": "Don't pronounce the 'ugh' at the end. It sounds like 'thur-oh'",
+      "example": "She did a thorough job cleaning the house."
+    },
+    {
+      "id": 2,
+      "word": "Address",
+      "correctPronunciation": "/əˈdres/ (verb) or /ˈæd.res/ (noun)",
+      "commonMistake": "/ðə ˈæd.res/",
+      "tips": "As a verb, stress the second syllable: uh-DRES. As a noun, stress the first: AD-dres.",
+      "example": "I need to address this issue immediately."
+    },
+    {
+      "id": 3,
+      "word": "Worcestershire",
+      "correctPronunciation": "/ˈwʊs.tə.ʃer/",
+      "commonMistake": "/wɔr.ses.ter.ʃaɪr/",
+      "tips": "This word is notoriously tricky. Practice saying it as 'WOO-ster-sher'",
+      "example": "Worcestershire sauce adds great flavor to this dish."
+    },
+    {
+      "id": 4,
+      "word": "Entrepreneur",
+      "correctPronunciation": "/ˌɑn.trə.pəˈnɝ/",
+      "commonMistake": "/ˌɛn.trə.prə.ˈnɜr/",
+      "tips": "Stress on the last syllable. AHN-truh-puh-NUR. The 'e' at the start is unstressed.",
+      "example": "Many entrepreneurs start their own businesses."
+    },
+    {
+      "id": 5,
+      "word": "Queue",
+      "correctPronunciation": "/kjuː/",
+      "commonMistake": "/kweɪ/ or /ku.ɛ/",
+      "tips": "Sounds exactly like the letter 'Q'. Only the first letter is pronounced!",
+      "example": "There's a long queue at the store."
+    }
+  ]
+}
